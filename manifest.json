@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Discord Emoji Sender",
+  "version": "0.0.1",
+  "description": "Send discord nitro emojis by image url",
+  "content_scripts": [
+    {
+      "matches": ["https://discord.com/*"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
