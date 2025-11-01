@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
   "name": "Discord Emoji Sender",
-  "version": "0.0.1",
-  "description": "Send discord nitro emojis by image url",
+  "version": "0.1.0",
+  "description": "Save and send discord nitro emojis by image url",
+  "permissions": ["storage"],
   "content_scripts": [
     {
       "matches": ["https://discord.com/*"],
